@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,inference_ms_per_image,training_seconds,parameter_count,best_phase,best_validation_accuracy,model_size_mb
+InceptionV3,0.9685534591194969,0.9701960784313726,0.9718253968253968,0.9709159025929214,194.67347358652162,1933.4609310999513,24360172,finetune,0.9748427672955975,93.25230693817139

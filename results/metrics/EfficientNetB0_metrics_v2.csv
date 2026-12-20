@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,inference_ms_per_image,training_seconds,parameter_count,best_phase,best_validation_accuracy,model_size_mb
+EfficientNetB0,0.9748427672955975,0.9765873015873016,0.9765873015873016,0.9765873015873016,47.46394842986088,709.8868704999331,4015234,finetune,0.9685534591194969,15.59875774383545

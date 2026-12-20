@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,inference_ms_per_image,training_seconds,parameter_count,best_phase,best_validation_accuracy,model_size_mb
+MobileNetV2,0.9811320754716981,0.9805128205128205,0.9857142857142858,0.9824692862219515,30.451318238856,382.0168919999851,2231558,finetune,0.9685534591194969,8.74366283416748

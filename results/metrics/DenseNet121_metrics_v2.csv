@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,inference_ms_per_image,training_seconds,parameter_count,best_phase,best_validation_accuracy,model_size_mb
+DenseNet121,0.949685534591195,0.9547258297258296,0.9458333333333333,0.948129131533908,127.30014024876387,5034.9429023999255,6960006,finetune,0.9811320754716981,27.121764183044434

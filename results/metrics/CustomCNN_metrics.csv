@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,training_seconds,inference_ms_per_image,parameter_count,best_validation_accuracy,model_size_mb
+CustomCNN,0.8301886792452831,0.8630149547657311,0.8185966810966812,0.8262373650496663,147.81515490007587,1.7959257871873162,619334,0.8176100628930818,2.3667497634887695

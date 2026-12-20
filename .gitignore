@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+﻿# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Dataset images distributed separately
+data/raw/train/train/
+data/raw/test/test/
+
+# Exclude team members' notebooks
+notebooks/03_EfficientNetB0.ipynb
+notebooks/04_ResNet50.ipynb
+notebooks/05_DenseNet121.ipynb
+notebooks/06_VGG16.ipynb
+notebooks/07_InceptionV3.ipynb
+
+# Exclude team members' model checkpoints
+models/EfficientNetB0/
+models/DenseNet121/
+models/VGG16/
+models/InceptionV3/

@@ -1,0 +1,3 @@
+Model,Accuracy,Macro Precision,Macro Recall,Macro F1,Model Size (MB),CPU Latency (ms/image)
+ResNet50 FP32,1.0,1.0,1.0,1.0,90.02142238616943,113.77075375057757
+ResNet50 INT8 PTQ,1.0,1.0,1.0,1.0,22.988207817077637,29.87542500195559

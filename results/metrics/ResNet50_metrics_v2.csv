@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,inference_ms_per_image,training_seconds,parameter_count,best_phase,best_validation_accuracy,model_size_mb
+ResNet50,1.0,1.0,1.0,1.0,566.5659786146368,3063.6193892001174,23520326,finetune,0.9937106918238994,90.02377605438232

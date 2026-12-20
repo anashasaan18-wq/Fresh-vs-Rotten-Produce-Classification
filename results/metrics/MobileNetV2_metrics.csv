@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,inference_ms_per_image,training_seconds,parameter_count,model_size_mb
+MobileNetV2,0.9559748427672956,0.9587698412698411,0.9569444444444444,0.9576979978983462,25.17757924499119,2180.2622618000023,2231558,8.74274730682373
