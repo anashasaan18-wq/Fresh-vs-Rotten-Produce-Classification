@@ -1,0 +1,22 @@
+{
+  "dataset_name": "Fruit Classification Dataset",
+  "task": "image-classification",
+  "num_classes": 6,
+  "classes": [
+    "fresh_apple",
+    "fresh_banana",
+    "fresh_orange",
+    "rotten_apple",
+    "rotten_banana",
+    "rotten_orange"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "splits": [
+    "train",
+    "test"
+  ],
+  "label_source": "train.csv"
+}

@@ -1,0 +1,7 @@
+,fresh_apple,fresh_banana,fresh_orange,rotten_apple,rotten_banana,rotten_orange
+fresh_apple,14,1,0,9,0,0
+fresh_banana,4,17,0,1,0,0
+fresh_orange,0,1,15,5,0,0
+rotten_apple,0,2,0,33,0,0
+rotten_banana,0,2,0,3,21,7
+rotten_orange,0,0,1,8,1,14

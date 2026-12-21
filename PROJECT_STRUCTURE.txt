@@ -1,0 +1,30 @@
+Fresh_vs_Rotten_Project_Ready/
+├── data/
+│   ├── raw/                 # put train.csv, train/train/, test/test/ here
+│   └── processed/           # generated split CSV files
+├── notebooks/               # all 8 Jupyter notebooks live here
+│   ├── 01_Data_Analysis_and_Baselines.ipynb
+│   ├── 02_MobileNetV2.ipynb
+│   ├── 03_EfficientNetB0.ipynb
+│   ├── 04_ResNet50.ipynb
+│   ├── 05_DenseNet121.ipynb
+│   ├── 06_VGG16.ipynb
+│   ├── 07_InceptionV3.ipynb
+│   └── 08_Final_Comparison_GradCAM.ipynb
+├── src/                     # reusable Python implementation
+├── models/                  # saved trained checkpoints (.pth), NOT notebooks
+│   ├── MLP/
+│   ├── CustomCNN/
+│   ├── MobileNetV2/
+│   ├── EfficientNetB0/
+│   ├── ResNet50/
+│   ├── DenseNet121/
+│   ├── VGG16/
+│   └── InceptionV3/
+├── results/
+│   ├── figures/
+│   ├── gradcam/
+│   └── metrics/
+├── docs/
+├── requirements.txt
+└── README.md

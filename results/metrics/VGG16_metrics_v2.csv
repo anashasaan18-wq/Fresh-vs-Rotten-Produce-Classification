@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,inference_ms_per_image,training_seconds,parameter_count,best_phase,best_validation_accuracy,model_size_mb
+VGG16,0.9559748427672956,0.9618764302059496,0.950595238095238,0.9549215825603384,370.2179842757401,5311.73792590003,134285126,finetune,0.949685534591195,512.2683477401733

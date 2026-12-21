@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,training_seconds,inference_ms_per_image,parameter_count,best_validation_accuracy,model_size_mb
+MLP,0.7169811320754716,0.7724903946118021,0.7054834054834055,0.7201698797443479,132.26726959994994,0.20407547196080475,6358406,0.7044025157232704,24.258355140686035
